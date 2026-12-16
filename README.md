@@ -1,8 +1,7 @@
 # Reproducibility Code Package: Permutation Resolution Ceilings and False-Discovery Inflation in Microbial Sliding-Window Genome Scans
 
 **Manuscript Title:** *Permutation resolution ceilings and false-discovery inflation in microbial sliding-window genome scans: analytical bounds, dependency-aware calibration, and a 1,000-genome audit*  
-**Authors:** Duong Huy Nguyen\*, Ngoc Tung Quach, Thuong Thi Ho, Hoai Thu Tran, Nhung Thi Doan, Quang Ho Tran, Duc Hoang Le, Van Ngoc Bui, Quyet Tien Phi, Ha Hoang Chu, Ngoc Bich Pham\*, Hung Khac Nguyen  
-**Journal:** *PLOS Computational Biology*
+**Authors:** Duong Huy Nguyen\*, Ngoc Tung Quach, Thuong Thi Ho, Hoai Thu Tran, Nhung Thi Doan, Quang Ho Tran, Duc Hoang Le, Van Ngoc Bui, Quyet Tien Phi, Ha Hoang Chu, Ngoc Bich Pham\*, Hung Khac Nguyen
 
 ---
 
@@ -22,7 +21,7 @@ All scripts resolve input tables directly from `Source_Data/` using relative rep
 | `permscan_wrapper.py` | Python (`ctypes`) | Python bindings to `libpermscan_core.so`, Benjamini–Hochberg (`BH`) / Benjamini–Yekutieli (`BY`) control, $C^1$-continuous tangent-exponentially spliced Generalized Pareto Distribution (`GPD`) tail extrapolation (`gpd_pvalue_c1`, `gpd_quantile_c1`), valid two-stage independent Adaptive Marginal (`run_valid_adaptive_marginal`), and post-filter selective-inference audit. |
 | `00_Verify_Tables_and_UnitTests.py` | Python | Verifies the C99 kernel across 8 deterministic unit tests (C99-vs-Python parity, Proposition 1 boundary, 5-method + $C^1$-GPD pipeline, circular-shift vs. block-permutation invariance, seed determinism, input validation & SWAR clamp, $C^1$ GPD monotonicity/smoothness/inverse, and valid 2-stage Adaptive Marginal) and audits all manuscript summary and sensitivity tables against `Source_Data/`. |
 | `01_Reproduce_Pillar1_and_Pillar2_Benchmarks.py` | Python | Reproduces Pillar 1 analytical phase-diagram bounds (`M` × `B`) and Pillar 2 Markov-autocorrelated synthetic $H_0$ FWER and $H_1$ power/FDR benchmarks calibrated from `Source_Data/manifest_1000g.tsv`. Supports `--quick` smoke mode or full run (`N_0 = 500`, `N_1 = 200` with disjoint per-cell seeds). |
-| `02_Reproduce_Figures_1_to_4.py` | Python | Generates all five publication figures (`Fig1.tif`–`Fig4.tif` and `S1_Fig.tif`, LZW-compressed 600 ppi RGB TIFFs formatted for *PLOS Computational Biology*) in `Figures/`. |
+| `02_Reproduce_Figures_1_to_4.py` | Python | Generates all five publication figures (`Fig1.tif`–`Fig4.tif` and `S1_Fig.tif`, LZW-compressed 600 ppi RGB TIFFs formatted for journal publication) in `Figures/`. |
 
 ---
 
