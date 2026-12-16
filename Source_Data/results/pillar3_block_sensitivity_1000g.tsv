@@ -1,0 +1,6 @@
+block_size	method_label	total_calls_1000G	genomes_ge1	bacteria_800	filam_fungi_180	yeast_calls_20	yeast_genomes_ge1	yeast_fwer	median_wall_ms
+1	M3 (b=1 i.i.d.)	421	284	184	234	3	2	0.1000	60.6
+2	Blk_WY (b=2)	198	163	102	95	1	1	0.0500	67.2
+3	Blk_WY (b=3)	117	110	62	54	1	1	0.0500	60.4
+4	Blk_WY (b=4)	68	67	33	35	0	0	0.0000	56.9
+5	Blk_WY (b=5)	40	40	16	24	0	0	0.0000	54.7

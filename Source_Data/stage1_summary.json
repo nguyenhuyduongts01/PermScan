@@ -1,0 +1,16 @@
+{
+  "n_genomes": 1000,
+  "n_bacteria": 800,
+  "n_bacteria_genera": 285,
+  "n_bacteria_species": 501,
+  "n_fungi": 200,
+  "n_fungi_genera": 50,
+  "n_fungi_species": 194,
+  "n_yeast_controls": 20,
+  "total_genes": 5277731,
+  "M_starts_min": 129,
+  "M_starts_median": 2158.0,
+  "M_starts_max": 9053,
+  "elapsed_sec": 751.89,
+  "failed_primary": []
+}

@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark data, please cite our study."
+title: "Permutation resolution ceilings and false-discovery inflation in microbial sliding-window genome scans: analytical bounds, dependency-aware calibration, and a 1,000-genome audit"
+type: software
+authors:
+  - family-names: Nguyen
+    given-names: Duong Huy
+    orcid: "https://orcid.org/0000-0001-8313-3455"
+    affiliation: "Institute of Biology, Vietnam Academy of Science and Technology (VAST), Hanoi, Vietnam"
+  - family-names: Quach
+    given-names: Ngoc Tung
+    affiliation: "Institute of Biology, Vietnam Academy of Science and Technology (VAST), Hanoi, Vietnam"
+  - family-names: Ho
+    given-names: Thuong Thi
+    affiliation: "Institute of Biology, Vietnam Academy of Science and Technology (VAST), Hanoi, Vietnam"
+  - family-names: Tran
+    given-names: Hoai Thu
+    affiliation: "Institute of Biology, Vietnam Academy of Science and Technology (VAST), Hanoi, Vietnam"
+  - family-names: Doan
+    given-names: Nhung Thi
+    affiliation: "Institute of Biology, Vietnam Academy of Science and Technology (VAST), Hanoi, Vietnam"
+  - family-names: Tran
+    given-names: Quang Ho
+    affiliation: "Institute of Biology, Vietnam Academy of Science and Technology (VAST), Hanoi, Vietnam"
+  - family-names: Le
+    given-names: Duc Hoang
+    affiliation: "Institute of Biology, Vietnam Academy of Science and Technology (VAST), Hanoi, Vietnam"
+  - family-names: Bui
+    given-names: Van Ngoc
+    affiliation: "Institute of Biology, Vietnam Academy of Science and Technology (VAST), Hanoi, Vietnam"
+  - family-names: Phi
+    given-names: Quyet Tien
+    affiliation: "Institute of Biology, Vietnam Academy of Science and Technology (VAST), Hanoi, Vietnam"
+  - family-names: Chu
+    given-names: Ha Hoang
+    affiliation: "Institute of Biology, Vietnam Academy of Science and Technology (VAST), Hanoi, Vietnam"
+  - family-names: Pham
+    given-names: Ngoc Bich
+    affiliation: "Institute of Biology, Vietnam Academy of Science and Technology (VAST), Hanoi, Vietnam"
+  - family-names: Nguyen
+    given-names: Hung Khac
+    affiliation: "High Technology Innovation Center, Vietnam Academy of Science and Technology (VAST), Hanoi, Vietnam"
+license: MIT
+# repository-code: "https://github.com/<username>/PermScan-Multiplicity-PLOSCompBiol"
+# doi: "10.5281/zenodo.<deposit_id>"
